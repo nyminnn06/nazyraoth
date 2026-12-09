@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievements | Zee's Corner</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<header>
+<nav>
+<a href="index.html">Home</a>
+<a href="achievements.html" class="active">Achievements</a>
+<a href="favourites.html">Favourites</a>
+<a href="gallery.html">Gallery</a>
+<a href="contact.html">Connect</a>
+</nav>
+
+<div class="dt">
+<div id="date"></div>
+<div id="time"></div>
+</div>
+</header>
+
+<!-- Achievements Section -->
+
+<section class="achievement-section">
+
+<p class="eyebrow">ZEE'S CORNER</p>
+<h1 class="achievement-title">
+Little milestones. <span>Big memories.</span>
+</h1>
+
+<p class="achievement-intro"> A collection of achievements that I owned.</p>
+
+<div class="achievement-grid">
+
+<!-- Academic Card -->
+<div class="achievement-card">
+<span class="achievement-number">01</span>
+<h2>Academic</h2>
+
+<p>Learning, growth and dedication.</p>
+
+<button class="achievement-btn"
+onclick="openAchievement('academicModal')">
+View achievements &#8599;
+</button>
+</div>
+
+        <!-- Sports Card -->
+
+        <div class="achievement-card">
+
+            <span class="achievement-number">02</span>
+
+            <h2>Sports</h2>
+
+            <p>Passion, teamwork and determination.</p>
+
+            <button class="achievement-btn"
+                    onclick="openAchievement('sportsModal')">
+                View achievements &#8599;
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Academic Popup -->
+
+<div class="achievement-overlay" id="academicModal">
+<div class="achievement-modal">
+
+<div class="achievement-scroll">
+<h1>Academic Achievements</h1>
+
+<div class="achievement-list">
+<div class="achievement-item">
+<div class="flashcard-number">01</div>
+
+<h3>Achive Outstanding result for Sijil Pembelajaran Malaysia (SPM)</h3>
+<hr>
+<p> She has managed to get 8As during her SPM in 2022.</p>
+</div>
+
+<div class="achievement-item">
+<div class="flashcard-number">02</div>
+
+
+      
+<h3> Managed to get listed as a dean list candidate for 5 semester stright</h3>
+<hr>
+<p>She has mantained her CGPA to be above 3.75 for every semester .</p>
+</div>
+
+<div class="achievement-item">
+<div class="flashcard-number">03</div>
+
+<h3>Has been awarded the title Student of the Year during high school   3</h3>
+<hr>
+
+<p>She has earned  the title Student of the Year twice during her high school years  .</p>
+</div>
+</div>
+</div>
+
+<div class="achievement-bottom">
+    <button class="achievement-btn"
+            onclick="closeAchievement('academicModal')">
+        Close
+    </button>
+</div>
+</div>
+</div>
+
+
+<!-- Sports Popup -->
+
+<div class="achievement-overlay" id="sportsModal">
+
+    <div class="achievement-modal">
+
+        <div class="achievement-scroll">
+
+            <h1>Sports Achievements</h1>
+
+            <div class="achievement-list">
+
+    <div class="achievement-item">
+        <div class="flashcard-number">01</div>
+
+        <h3>Volleyball Excellence</h3>
+
+        <hr>
+
+        <p> Very dedicated to vollyball and actively participates in volleyball competitions and has achieved several top placements through dedication and teamwork.</p>
+    </div>
+
+    <div class="achievement-item">
+        <div class="flashcard-number">02</div>
+
+    
+        <h3> KPTM Bangi Volleyball Representative </h3>
+
+        <hr>
+
+        <p> She was picked to represented KPTM Bangi in a friendly volleyball competition and secured first place</p>
+    </div>
+
+    <div class="achievement-item">
+        <div class="flashcard-number">03</div>
+
+        <h3>Active in Badminton Community in College</h3>
+
+        <hr>
+
+        <p> Passionate about badminton and regularly participates in related activities.</p>
+    </div>
+
+</div>
+        </div>
+
+      <div class="achievement-bottom">
+    <button class="achievement-btn"
+            onclick="closeAchievement('sportsModal')">
+        Close
+    </button>
+</div>
+
+    </div>
+
+</div>
+
+<!-- Library of Accomplishments -->
+
+<section class="accomplishment-section">
+
+    <p class="eyebrow">MOMENTS OF PRIDE</p>
+
+    <h2 class="accomplishment-title">
+        Library <span>of accomplishments.</span>
+    </h2>
+
+    <p class="accomplishment-intro">
+        A few moments worth celebrating.
+    </p>
+
+    <div class="accomplishment-grid">
+
+        <div class="accomplishment-photo">
+            <img src="deanlist.jpg" alt="Academic Excellence">
+            <p>Academic Excellence</p>
+        </div>
+
+        <div class="accomplishment-photo">
+            <img src="bolatampar1.jpg" alt="Sports Competition">
+            <p>Sports Competition</p>
+        </div>
+
+        <div class="accomplishment-photo">
+            <img src="bolartampar2.jpg" alt="A Proud Moment">
+            <p>A Proud Moment</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<div id="galleryPopup" class="gallery-popup">
+
+    <span class="gallery-close" onclick="closeImage()">
+        &times;
+    </span>
+
+    <button class="gallery-prev" onclick="changeImage(-1)">
+        &#10094;
+    </button>
+
+    <img id="popupImage" alt="Enlarged image">
+
+    <button class="gallery-next" onclick="changeImage(1)">
+        &#10095;
+    </button>
+
+</div>
+
+<footer>
+  <span>Made with personal memories.</span>
+  <span> Created by Nina Yasmin Marzulino © The website is develop to fulfill the requirement of IMD318</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

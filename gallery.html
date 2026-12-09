@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Zee's Corner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+    <nav>
+     <a href="index.html">Home</a>
+     <a href="achievements.html">Achievements</a>
+     <a href="favourites.html">Favourites</a>
+     <a href="gallery.html" class="active">Gallery</a>
+     <a href="contact.html">Connect</a>
+    </nav>
+
+    <!-- Date and Time -->
+
+    <div class="dt">
+    <div id="date"></div>
+    <div id="time"></div>
+    </div>
+
+</header>
+</nav>
+
+    
+<!-- Gallery Section -->
+<section class="gallery-section">
+
+<p class="gallery-label">ZEE'S CORNER</p>
+<h1 class="gallery-title"> Gallery <span>of moments.</span> </h1>
+
+<div class="gallery-grid">
+<div class="gallery-box box1">
+<img src="smallzyra1.jpg">
+</div>
+
+<div class="gallery-box box2">
+<img src="smallzyra2.jpg"> 
+</div>
+
+<div class="gallery-box box3">
+<img src="smallzyra3.jpg">
+</div>
+
+<div class="gallery-box box4">
+<img src="familypic1.jpg">
+</div>
+
+<div class="gallery-box box5">
+<img src="familypic2.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="familypic3.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra12.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra14.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra15.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra16.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra17.jpg">
+</div>
+
+<div class="gallery-box box6">
+<img src="zyra18.jpg">
+</div>
+
+
+
+
+
+</div>
+</div>
+</section>
+
+<!-- Image Popup -->
+
+<div id="galleryPopup" class="gallery-popup">
+<span class="gallery-close" onclick="closeImage()">
+&times;
+</span>
+
+<!-- Previous Button -->
+<button class="gallery-prev" onclick="changeImage(-1)">
+&#10094;
+</button>
+
+<img id="popupImage" src="" alt="Enlarged image">
+<!-- Next Button -->
+<button class="gallery-next" onclick="changeImage(1)">
+&#10095;
+</button>
+</div>
+<footer>
+  <span>Made with personal memories.</span>
+  <span> Created by Nina Yasmin Marzulino © The website is develop to fulfill the requirement of IMD318</span>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
